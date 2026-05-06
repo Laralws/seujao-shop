@@ -1,0 +1,190 @@
+import { Course, Plan, User } from '@/types';
+
+export const mockPlans: Plan[] = [
+  {
+    id: 'psychology-clinic',
+    name: 'Psicologia Clínica',
+    description: 'Aprenda técnicas avançadas de atendimento clínico e psicoterapia',
+    price: 97,
+    billingPeriod: 'monthly',
+    features: [
+      'Acesso a 8 cursos completos',
+      'Certificados validados',
+      'Comunidade exclusiva',
+      'Suporte via email',
+      'Materiais em PDF',
+    ],
+    courses: ['curso-1', 'curso-2', 'curso-3'],
+    highlighted: false,
+  },
+  {
+    id: 'sports-psychology',
+    name: 'Psicologia Esportiva',
+    description: 'Especialize-se no acompanhamento psicológico de atletas',
+    price: 97,
+    billingPeriod: 'monthly',
+    features: [
+      'Acesso a 7 cursos especializados',
+      'Mentorias ao vivo',
+      'Comunidade de atletas',
+      'Suporte prioritário',
+      'Materiais exclusivos',
+    ],
+    courses: ['curso-4', 'curso-5', 'curso-6'],
+    highlighted: false,
+  },
+  {
+    id: 'combo-total',
+    name: 'Combo Performance Total',
+    description: 'Domine clínica e esportes - a combinação perfeita',
+    price: 147,
+    billingPeriod: 'monthly',
+    features: [
+      'Todos os 15 cursos',
+      'Mentorias ilimitadas',
+      'Comunidade VIP',
+      'Suporte 24/7',
+      'Masterclasses exclusivas',
+      'Certificação avançada',
+    ],
+    courses: [
+      'curso-1',
+      'curso-2',
+      'curso-3',
+      'curso-4',
+      'curso-5',
+      'curso-6',
+    ],
+    highlighted: true,
+  },
+];
+
+export const mockCourses: Course[] = [
+  {
+    id: 'curso-1',
+    title: 'Fundamentos da Psicologia Clínica',
+    description: 'Compreenda os pilares da prática clínica moderna',
+    instructor: 'Dr. José Vinícius',
+    category: 'psychology-clinic',
+    thumbnail:
+      'https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=300&fit=crop',
+    duration: '12 horas',
+    totalLessons: 24,
+    progress: 45,
+    started: true,
+    modules: [
+      {
+        id: 'mod-1-1',
+        title: 'Introdução e Conceitos Básicos',
+        description: 'Estabeleça uma base sólida',
+        order: 1,
+        lessons: [
+          {
+            id: 'aula-1-1-1',
+            title: 'O que é Psicologia Clínica?',
+            description: 'Definição e escopo da disciplina',
+            videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+            duration: 15,
+            order: 1,
+            completed: true,
+            materials: [
+              {
+                id: 'mat-1',
+                title: 'Guia Introdutório',
+                type: 'pdf',
+                url: '#',
+                downloadUrl: '#',
+              },
+            ],
+          },
+          {
+            id: 'aula-1-1-2',
+            title: 'História e Evolução',
+            description: 'Jornada histórica da psicologia',
+            videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+            duration: 20,
+            order: 2,
+            completed: true,
+          },
+          {
+            id: 'aula-1-1-3',
+            title: 'Métodos e Abordagens',
+            description: 'Diferentes perspectivas clínicas',
+            videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+            duration: 25,
+            order: 3,
+            completed: false,
+          },
+        ],
+      },
+      {
+        id: 'mod-1-2',
+        title: 'Técnicas de Entrevista',
+        description: 'Dominar a arte da comunicação',
+        order: 2,
+        lessons: [
+          {
+            id: 'aula-1-2-1',
+            title: 'Estrutura da Entrevista Clínica',
+            description: 'Elementos fundamentais',
+            videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+            duration: 30,
+            order: 1,
+            completed: false,
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'curso-2',
+    title: 'Psicoterapia Cognitivo-Comportamental',
+    description: 'Técnicas avançadas de TCC',
+    instructor: 'Dra. Maria Silva',
+    category: 'psychology-clinic',
+    thumbnail:
+      'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=500&h=300&fit=crop',
+    duration: '15 horas',
+    totalLessons: 32,
+    progress: 0,
+    modules: [],
+  },
+  {
+    id: 'curso-4',
+    title: 'Psicologia do Esporte Aplicada',
+    description: 'Otimize o desempenho atlético',
+    instructor: 'Prof. Carlos Santos',
+    category: 'sports-psychology',
+    thumbnail:
+      'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=300&fit=crop',
+    duration: '14 horas',
+    totalLessons: 28,
+    progress: 60,
+    started: true,
+    modules: [],
+  },
+];
+
+export const mockCurrentUser: User = {
+  id: '1',
+  name: 'João Silva',
+  email: 'joao@example.com',
+  avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=João',
+  role: 'user',
+  plan: 'combo-total',
+  coursesCompleted: 2,
+  totalProgress: 45,
+  joinedAt: '2024-01-15',
+};
+
+export const mockAdminUser: User = {
+  id: 'admin-1',
+  name: 'Dr. José Vinícius',
+  email: 'jose@elitemental.com',
+  avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Jose',
+  role: 'admin',
+  plan: 'combo-total',
+  coursesCompleted: 15,
+  totalProgress: 100,
+  joinedAt: '2023-01-01',
+};

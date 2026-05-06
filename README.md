@@ -63,48 +63,34 @@ senha: admin123
 ## 📦 Instalação
 
 ```bash
-# Clone o repositório
-git clone https://github.com/Laralws/elite-mental-platform.git
-
-# Instale as dependências
+git clone https://github.com/Laralws/seujao-shop.git
+cd seujao-shop
+git checkout elite-mental-platform
 npm install
-
-# Configure as variáveis de ambiente
 cp .env.example .env.local
-
-# Inicie o servidor de desenvolvimento
 npm run dev
 ```
 
 Abra [http://localhost:3000](http://localhost:3000) no seu navegador.
 
-## 📚 Funcionalidades
+## ✅ Funcionalidades
 
 ### Para Usuários
-- ✅ Dashboard personalizado
-- ✅ Assistir aulas com player interativo
-- ✅ Playlist de módulos
-- ✅ Acompanhamento de progresso
-- ✅ Download de materiais
-- ✅ Gerenciar perfil
-- ✅ Suporte
+- Dashboard personalizado
+- Assistir aulas com player interativo
+- Playlist de módulos
+- Acompanhamento de progresso
+- Download de materiais
+- Gerenciar perfil
+- Suporte
 
 ### Para Administradores
-- ✅ Dashboard com métricas
-- ✅ Gestão de membros
-- ✅ Upload de novas aulas
-- ✅ Edição de módulos
-- ✅ Análise de vendas
+- Dashboard com métricas
+- Gestão de membros
+- Upload de novas aulas
+- Edição de módulos
+- Análise de vendas
 
-## 🛠️ Scripts Disponíveis
-
-```bash
-npm run dev      # Inicia servidor de desenvolvimento
-npm run build    # Cria build de produção
-npm run start    # Inicia servidor de produção
-npm run lint     # Executa linter
-```
-
-## 📝 Licença
+## 📜 Licença
 
 Todos os direitos reservados © 2026 Elite Mental.
